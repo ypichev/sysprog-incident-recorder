@@ -1,0 +1,35 @@
+### BOOT
+BANNER fw=lab5 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### BAD2-20s
+OK bad=2
+SCENARIO S3 seconds=20
+..
+STAT name=sensor n=2050 min_us=2057 avg_us=2127 max_us=3113
+STAT name=sensor_jitter n=2050 min_us=0 avg_us=55 max_us=1047
+STAT name=bus_wait n=2051 min_us=206 avg_us=215 max_us=1270
+STAT name=btn_latency n=40 min_us=234 avg_us=2483 max_us=24439
+STAT name=cmd_latency n=2000 min_us=308 avg_us=20497 max_us=35897
+STAT name=op_c n=49 min_us=382387 avg_us=403943 max_us=441800
+STAT name=log_write n=89 min_us=4701 avg_us=10927 max_us=51196
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=3 logs=89 ops=49 btn=40/40 ping=2000
+WINDOW us=20550340 busy_us=0 first_sample_us=55600 msp_used=656 msp_size=1024
+TASK name=Console prio=3 run_us=1167008 pct=5.6 stack_free_words=30
+TASK name=Capture prio=1 run_us=9349002 pct=45.4 stack_free_words=24
+TASK name=IDLE prio=0 run_us=0 pct=0.0 stack_free_words=43
+TASK name=Logger prio=2 run_us=205395 pct=0.9 stack_free_words=34
+TASK name=Bus prio=6 run_us=2526460 pct=12.2 stack_free_words=41
+TASK name=Sensor prio=5 run_us=2335583 pct=11.3 stack_free_words=49
+TASK name=Control prio=4 run_us=4966716 pct=24.1 stack_free_words=41
+QUEUE Bus max_used=2/8
+QUEUE Sensor max_used=1/4
+QUEUE Controller max_used=2/8
+QUEUE Console max_used=3/8
+QUEUE Logger max_used=2/8
+QUEUE Capture max_used=1/4
+DEFER Logger min_free=8/9
+POOL 1 min_free=17/20
+POOL 2 min_free=5/8
+LOST lines=0 buttons=0 sim_switch=93
+OPCTL timeouts=0 late=0 cancel_max_us=0
+END

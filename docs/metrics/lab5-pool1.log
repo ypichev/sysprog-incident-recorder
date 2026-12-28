@@ -1,0 +1,4 @@
+### BOOT
+BANNER fw=lab5 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+FATAL qp_error qf_dyn 630

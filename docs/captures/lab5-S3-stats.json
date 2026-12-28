@@ -1,0 +1,46 @@
+{
+ "event_to_react": {
+  "n": 21,
+  "min": 212,
+  "avg": 1116,
+  "max": 3243
+ },
+ "press_to_react": {
+  "n": 10,
+  "min": 224,
+  "avg": 1788,
+  "max": 3255
+ },
+ "react_width": {
+  "n": 21,
+  "min": 177,
+  "avg": 649,
+  "max": 2682
+ },
+ "sensor_period": {
+  "n": 989,
+  "min": 8953,
+  "avg": 10000,
+  "max": 11047
+ },
+ "sensor_dev": {
+  "n": 989,
+  "min": 0,
+  "avg": 20,
+  "max": 1047
+ },
+ "sensor_width": {
+  "n": 990,
+  "min": 2049,
+  "avg": 2098,
+  "max": 3163
+ },
+ "op_width": {
+  "n": 20,
+  "min": 240065,
+  "avg": 271817,
+  "max": 294475
+ },
+ "edges": 10563,
+ "span_us": 9952139
+}
