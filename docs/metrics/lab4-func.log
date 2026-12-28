@@ -1,0 +1,23 @@
+### BOOT
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### FUNC
+# CARGO, X=0.9 g (|a|=1.35 g)
+OK mode=CARGO
+# CARGO, X=2 g (|a|=2.24 g)
+EVT t_us=5423158 name=shock
+# X=0 g
+# CARGO, potentiometer 900/1023
+# SITE
+OK mode=SITE
+# SITE, X=0.9 g (|a|=1.35 g)
+EVT t_us=7203120 name=shock
+# X=0 g
+# SITE, potentiometer 900/1023
+EVT t_us=7933264 name=light
+# LOG
+REC seq=5 code=3 arg=225 t_ms=7934 crc=ok
+REC seq=6 code=1 arg=0 t_ms=8719 crc=ok
+REC seq=7 code=1 arg=0 t_ms=8839 crc=ok
+REC seq=8 code=4 arg=2 t_ms=8895 crc=ok
+REC seq=9 code=4 arg=2 t_ms=9068 crc=ok

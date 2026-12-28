@@ -1,0 +1,7 @@
+### BOOT
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### S3
+SCENARIO S3 seconds=5
+..
+### PING

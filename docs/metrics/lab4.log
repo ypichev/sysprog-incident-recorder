@@ -1,0 +1,251 @@
+### BOOT
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### S1
+SCENARIO S1 seconds=10
+STAT name=sensor n=1051 min_us=1259 avg_us=1287 max_us=1433
+STAT name=sensor_jitter n=1050 min_us=0 avg_us=7 max_us=1782
+STAT name=bus_wait n=1051 min_us=104 avg_us=105 max_us=120
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=10507006 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=12909 pct=0.1 stack_free_words=42
+TASK name=IDLE prio=0 run_us=9890701 pct=94.0 stack_free_words=43
+TASK name=sensor prio=4 run_us=572628 pct=5.4 stack_free_words=143
+TASK name=op prio=1 run_us=37801 pct=0.3 stack_free_words=54
+TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=55
+TASK name=logger prio=2 run_us=0 pct=0.0 stack_free_words=50
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=0
+END
+### S2
+SCENARIO S2 seconds=20
+..
+STAT name=sensor n=2050 min_us=1228 avg_us=1277 max_us=4183
+STAT name=sensor_jitter n=2050 min_us=0 avg_us=1 max_us=15
+STAT name=bus_wait n=2051 min_us=104 avg_us=107 max_us=3034
+STAT name=btn_latency n=7 min_us=149 avg_us=153 max_us=157
+STAT name=cmd_latency n=20 min_us=628 avg_us=634 max_us=638
+STAT name=op_c n=7 min_us=175254 avg_us=176085 max_us=177709
+STAT name=log_write n=14 min_us=2809 avg_us=3007 max_us=3649
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=14 ops=7 btn=7/7 ping=20
+WINDOW us=20514384 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=32211 pct=0.1 stack_free_words=39
+TASK name=IDLE prio=0 run_us=18150660 pct=88.4 stack_free_words=43
+TASK name=sensor prio=4 run_us=1098921 pct=5.3 stack_free_words=143
+TASK name=op prio=1 run_us=1218184 pct=5.9 stack_free_words=47
+TASK name=event prio=5 run_us=1788 pct=0.0 stack_free_words=55
+TASK name=logger prio=2 run_us=16495 pct=0.0 stack_free_words=46
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=2
+END
+### S3
+SCENARIO S3 seconds=20
+..
+STAT name=sensor n=2050 min_us=1228 avg_us=1315 max_us=4563
+STAT name=sensor_jitter n=2049 min_us=0 avg_us=6 max_us=166
+STAT name=bus_wait n=2050 min_us=104 avg_us=145 max_us=3405
+STAT name=btn_latency n=40 min_us=152 avg_us=158 max_us=190
+STAT name=cmd_latency n=2000 min_us=1174 avg_us=2864 max_us=5327
+STAT name=op_c n=103 min_us=174109 avg_us=196309 max_us=199341
+STAT name=log_write n=143 min_us=2786 avg_us=3470 max_us=14047
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=143 ops=103 btn=40/40 ping=2000
+WINDOW us=20513774 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1760166 pct=8.5 stack_free_words=39
+TASK name=IDLE prio=0 run_us=179090 pct=0.8 stack_free_words=43
+TASK name=op prio=1 run_us=17252870 pct=84.0 stack_free_words=45
+TASK name=sensor prio=4 run_us=1142716 pct=5.5 stack_free_words=143
+TASK name=event prio=5 run_us=9674 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=173946 pct=0.8 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=22
+END
+### COST
+COST switch_us min=116 max=176
+COST loop_us=164054 clean_us=160220 ticks=164 tick_cost_us=23
+END
+### INVM
+STAT name=sensor n=198 min_us=1251 avg_us=1608 max_us=3805
+STAT name=sensor_jitter n=197 min_us=0 avg_us=9 max_us=65
+STAT name=bus_wait n=198 min_us=104 avg_us=433 max_us=2467
+STAT name=log_write n=120 min_us=2809 avg_us=10933 max_us=28436
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=120 ops=0 btn=0/0 ping=0
+WINDOW us=1981430 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1423045 pct=71.6 stack_free_words=39
+TASK name=op prio=1 run_us=4569 pct=0.2 stack_free_words=45
+TASK name=IDLE prio=0 run_us=313421 pct=15.7 stack_free_words=43
+TASK name=sensor prio=4 run_us=120841 pct=6.0 stack_free_words=143
+TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=123978 pct=6.2 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=37
+END
+### INVS
+STAT name=sensor n=197 min_us=1244 avg_us=7709 max_us=29011
+STAT name=sensor_jitter n=196 min_us=0 avg_us=8103 max_us=19108
+STAT name=bus_wait n=197 min_us=102 avg_us=6521 max_us=27653
+STAT name=log_write n=62 min_us=2813 avg_us=30673 max_us=33526
+COUNT missed=53 rx_lost=0 log_lost=0 bus_err=0 logs=62 ops=0 btn=0/0 ping=0
+WINDOW us=1977681 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1499278 pct=75.6 stack_free_words=39
+TASK name=op prio=1 run_us=5845 pct=0.2 stack_free_words=45
+TASK name=IDLE prio=0 run_us=244345 pct=12.3 stack_free_words=43
+TASK name=sensor prio=4 run_us=120593 pct=6.0 stack_free_words=143
+TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=109761 pct=5.5 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=51
+END
+### STARVE
+STAT name=sensor n=250 min_us=1229 avg_us=1284 max_us=2020
+STAT name=sensor_jitter n=249 min_us=0 avg_us=8012 max_us=8661
+STAT name=bus_wait n=250 min_us=104 avg_us=106 max_us=133
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=2506770 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=9272 pct=0.3 stack_free_words=39
+TASK name=op prio=1 run_us=1499 pct=0.0 stack_free_words=45
+TASK name=IDLE prio=0 run_us=367249 pct=14.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=131552 pct=5.2 stack_free_words=143
+TASK name=logger prio=2 run_us=0 pct=0.0 stack_free_words=37
+TASK name=event prio=5 run_us=2000165 pct=79.6 stack_free_words=52
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=58
+END
+### QUEUE
+QUEUE sent=50 accepted=8 lost=42 len=8
+STAT name=sensor n=10 min_us=1259 avg_us=1548 max_us=2236
+STAT name=sensor_jitter n=9 min_us=0 avg_us=1 max_us=6
+STAT name=bus_wait n=10 min_us=104 avg_us=371 max_us=1070
+STAT name=log_write n=8 min_us=2846 avg_us=3376 max_us=3915
+COUNT missed=0 rx_lost=0 log_lost=42 bus_err=0 logs=8 ops=0 btn=0/0 ping=0
+WINDOW us=109477 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=9623 pct=8.4 stack_free_words=39
+TASK name=op prio=1 run_us=298 pct=0.2 stack_free_words=45
+TASK name=IDLE prio=0 run_us=84114 pct=74.1 stack_free_words=43
+TASK name=sensor prio=4 run_us=6803 pct=5.9 stack_free_words=143
+TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=8513 pct=7.5 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=62
+END
+### MASK
+MASK n=1000 systick_in=357 switch_in=71 nvic_in=23 pendsv_in=1000 primask=1
+END
+### MASKK
+EVT t_us=73232165 name=sensor_lost
+MASK n=1000 systick_in=0 switch_in=0 nvic_in=0 pendsv_in=0 primask=1
+END
+EVT t_us=73666647 name=sensor_ok
+### BURST
+OK
+OK burst 50
+STAT name=sensor n=204 min_us=1257 avg_us=1358 max_us=4413
+STAT name=sensor_jitter n=203 min_us=0 avg_us=1 max_us=56
+STAT name=bus_wait n=205 min_us=104 avg_us=183 max_us=3248
+STAT name=btn_latency n=50 min_us=109 avg_us=191 max_us=497
+STAT name=op_c n=2 min_us=174315 avg_us=198440 max_us=222566
+STAT name=log_write n=23 min_us=2801 avg_us=3653 max_us=4539
+COUNT missed=0 rx_lost=0 log_lost=29 bus_err=0 logs=23 ops=2 btn=50/50 ping=0
+WINDOW us=2048586 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=17325 pct=0.8 stack_free_words=39
+TASK name=IDLE prio=0 run_us=1544093 pct=75.2 stack_free_words=43
+TASK name=sensor prio=4 run_us=112023 pct=5.4 stack_free_words=38
+TASK name=op prio=1 run_us=341464 pct=16.6 stack_free_words=45
+TASK name=event prio=5 run_us=11584 pct=0.5 stack_free_words=52
+TASK name=logger prio=2 run_us=27272 pct=1.3 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=76
+END
+### FAULT
+OK sensor off t_us=76343321
+EVT t_us=76371469 name=sensor_lost
+OK sensor on t_us=77418266
+EVT t_us=77423281 name=sensor_ok
+OK bus fault
+EVT t_us=78310569 name=sensor_lost
+OK bus ok
+EVT t_us=79163210 name=sensor_ok
+### TRACE
+OK
+SCENARIO S3 seconds=1
+..
+STAT name=sensor n=150 min_us=1250 avg_us=1296 max_us=3713
+STAT name=sensor_jitter n=149 min_us=0 avg_us=1 max_us=26
+STAT name=bus_wait n=150 min_us=104 avg_us=125 max_us=2545
+STAT name=btn_latency n=2 min_us=153 avg_us=157 max_us=161
+STAT name=cmd_latency n=100 min_us=1198 avg_us=3022 max_us=4049
+STAT name=op_c n=6 min_us=173308 avg_us=191957 max_us=197561
+STAT name=log_write n=8 min_us=2815 avg_us=3018 max_us=3782
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=8 ops=6 btn=2/2 ping=100
+WINDOW us=1513446 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=106017 pct=6.9 stack_free_words=39
+TASK name=op prio=1 run_us=998089 pct=65.7 stack_free_words=45
+TASK name=IDLE prio=0 run_us=323623 pct=21.3 stack_free_words=43
+TASK name=sensor prio=4 run_us=81823 pct=5.3 stack_free_words=38
+TASK name=event prio=5 run_us=484 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=9545 pct=0.6 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=187
+END
+SW t_us=0 task=e
+SW t_us=253 task=l
+SW t_us=772 task=o
+SW t_us=1734 task=l
+SW t_us=1938 task=o
+SW t_us=2934 task=l
+SW t_us=3413 task=o
+SW t_us=4349 task=s
+SW t_us=4646 task=o
+SW t_us=5502 task=s
+SW t_us=5750 task=o
+SW t_us=10345 task=c
+SW t_us=14346 task=s
+SW t_us=14649 task=c
+SW t_us=15511 task=s
+SW t_us=15754 task=c
+SW t_us=19561 task=o
+SW t_us=24349 task=s
+SW t_us=24646 task=o
+SW t_us=25501 task=s
+SW t_us=25749 task=o
+SW t_us=34349 task=s
+SW t_us=34646 task=o
+SW t_us=35501 task=s
+SW t_us=35946 task=o
+SW t_us=44349 task=s
+SW t_us=44645 task=o
+SW t_us=45501 task=s
+SW t_us=45749 task=o
+SW t_us=54348 task=s
+SW t_us=54645 task=o
+SW t_us=55501 task=s
+SW t_us=55749 task=o
+SW t_us=64348 task=s
+SW t_us=64645 task=o
+SW t_us=65501 task=s
+SW t_us=65749 task=o
+SW t_us=74348 task=s
+SW t_us=74645 task=o
+SW t_us=75500 task=s
+SW t_us=75748 task=o
+SW t_us=84348 task=s
+SW t_us=84645 task=o
+SW t_us=85500 task=s
+SW t_us=85748 task=o
+SW t_us=94348 task=s
+SW t_us=94644 task=o
+SW t_us=95500 task=s
+SW t_us=95748 task=o
+SW t_us=97806 task=l
+SW t_us=98335 task=o
+SW t_us=99296 task=l
+SW t_us=99494 task=o
+SW t_us=100530 task=l
+SW t_us=101000 task=o
+SW t_us=104347 task=s
+SW t_us=104644 task=o
+SW t_us=105500 task=s
+SW t_us=105748 task=o
+SW t_us=110345 task=c
+SW t_us=114366 task=s
+SW t_us=114657 task=c
+SW t_us=115510 task=s
+SW t_us=115753 task=c
+### CRASH
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=4 damaged=1 last_seq=128
+REC seq=125 code=4 arg=2 t_ms=81085 crc=ok
+REC seq=126 code=1 arg=0 t_ms=81244 crc=ok
+REC seq=127 code=4 arg=2 t_ms=81284 crc=ok
+REC seq=128 code=4 arg=2 t_ms=81458 crc=ok
+REC seq=124 code=4 arg=2 t_ms=84448 crc=bad

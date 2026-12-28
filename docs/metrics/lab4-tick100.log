@@ -1,0 +1,27 @@
+### BOOT
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### S3
+SCENARIO S3 seconds=10
+..
+STAT name=sensor n=1051 min_us=1243 avg_us=1383 max_us=11480
+STAT name=sensor_jitter n=1050 min_us=0 avg_us=13 max_us=1589
+STAT name=bus_wait n=1051 min_us=104 avg_us=145 max_us=10331
+STAT name=btn_latency n=19 min_us=153 avg_us=166 max_us=198
+STAT name=cmd_latency n=1000 min_us=1165 avg_us=2550 max_us=4658
+STAT name=op_c n=52 min_us=178914 avg_us=191710 max_us=195216
+STAT name=log_write n=71 min_us=2803 avg_us=3636 max_us=13257
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=71 ops=52 btn=19/19 ping=1000
+WINDOW us=10513443 busy_us=0 first_sample_us=44854 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=882774 pct=8.3 stack_free_words=44
+TASK name=IDLE prio=0 run_us=446932 pct=4.2 stack_free_words=43
+TASK name=sensor prio=4 run_us=567490 pct=5.3 stack_free_words=143
+TASK name=op prio=1 run_us=8528119 pct=81.0 stack_free_words=45
+TASK name=event prio=5 run_us=4776 pct=0.0 stack_free_words=55
+TASK name=logger prio=2 run_us=84432 pct=0.8 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=11
+END
+### COST
+COST switch_us min=137 max=138
+COST loop_us=160837 clean_us=160220 ticks=16 tick_cost_us=38
+END

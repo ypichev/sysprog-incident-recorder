@@ -1,0 +1,43 @@
+### BOOT
+BANNER fw=lab4 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### STARVE-1
+STAT name=sensor n=250 min_us=1229 avg_us=9280 max_us=2000727
+STAT name=sensor_jitter n=250 min_us=0 avg_us=15927 max_us=1990824
+STAT name=bus_wait n=251 min_us=104 avg_us=106 max_us=146
+COUNT missed=199 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=2506939 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=IDLE prio=0 run_us=367358 pct=14.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=131329 pct=5.2 stack_free_words=143
+TASK name=event prio=5 run_us=2000143 pct=79.6 stack_free_words=55
+END
+### STARVE-2
+STAT name=sensor n=250 min_us=1231 avg_us=1281 max_us=1456
+STAT name=sensor_jitter n=250 min_us=0 avg_us=8000 max_us=8662
+STAT name=bus_wait n=251 min_us=104 avg_us=106 max_us=127
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=2506868 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=IDLE prio=0 run_us=367531 pct=14.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=131183 pct=5.2 stack_free_words=143
+TASK name=event prio=5 run_us=2000142 pct=79.6 stack_free_words=55
+END
+### STARVE-3
+STAT name=sensor n=250 min_us=1229 avg_us=1284 max_us=2024
+STAT name=sensor_jitter n=249 min_us=0 avg_us=8013 max_us=8662
+STAT name=bus_wait n=250 min_us=104 avg_us=106 max_us=146
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=2506482 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=IDLE prio=0 run_us=367131 pct=14.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=131381 pct=5.2 stack_free_words=143
+TASK name=event prio=5 run_us=2000144 pct=79.6 stack_free_words=55
+END
+### STARVE-4
+STAT name=sensor n=250 min_us=1228 avg_us=1281 max_us=1454
+STAT name=sensor_jitter n=249 min_us=0 avg_us=8014 max_us=8663
+STAT name=bus_wait n=250 min_us=104 avg_us=106 max_us=137
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=2506378 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=IDLE prio=0 run_us=367094 pct=14.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=131253 pct=5.2 stack_free_words=143
+TASK name=event prio=5 run_us=2000142 pct=79.6 stack_free_words=55
+END

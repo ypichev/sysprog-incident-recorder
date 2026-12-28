@@ -1,0 +1,18 @@
+lab3
+  бібліотека C та старт   FLASH   5082   RAM   2005
+  App                     FLASH   7793   RAM   2175
+  HAL                     FLASH   4569   RAM      4
+  разом                   FLASH  17444   RAM   4184
+lab4
+  бібліотека C та старт   FLASH   5105   RAM   2005
+  App                     FLASH  10022   RAM   2895
+  HAL                     FLASH   4569   RAM      4
+  FreeRTOS                FLASH   9128   RAM   5560
+  разом                   FLASH  28824   RAM  10464
+lab5
+  бібліотека C та старт   FLASH   5162   RAM   2004
+  App                     FLASH  13080   RAM   8812
+  HAL                     FLASH   4569   RAM      4
+  FreeRTOS                FLASH   5422   RAM    664
+  QP/C                    FLASH   3851   RAM    128
+  разом                   FLASH  32084   RAM  11612
