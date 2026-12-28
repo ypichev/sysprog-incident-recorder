@@ -25,15 +25,15 @@ END
 ### S3
 SCENARIO S3 seconds=20
 ..
-STAT name=loop n=172 min_us=90 avg_us=117891 max_us=162461
-STAT name=sensor n=152 min_us=979 avg_us=1015 max_us=1194
-STAT name=sensor_jitter n=151 min_us=6 avg_us=124727 max_us=152476
-STAT name=btn_latency n=40 min_us=1883 avg_us=87304 max_us=161268
-STAT name=cmd_latency n=114 min_us=148216 avg_us=3283832 max_us=4045165
-STAT name=op_c n=125 min_us=154993 avg_us=158107 max_us=158592
-STAT name=log_write n=131 min_us=2433 avg_us=2456 max_us=2556
+STAT name=loop n=172 min_us=81 avg_us=117894 max_us=162325
+STAT name=sensor n=152 min_us=978 avg_us=1014 max_us=1201
+STAT name=sensor_jitter n=151 min_us=1 avg_us=124725 max_us=152340
+STAT name=btn_latency n=40 min_us=2054 avg_us=87383 max_us=161405
+STAT name=cmd_latency n=114 min_us=148365 avg_us=3283921 max_us=4045318
+STAT name=op_c n=125 min_us=154994 avg_us=158108 max_us=158592
+STAT name=log_write n=131 min_us=2427 avg_us=2452 max_us=2620
 COUNT missed=1859 rx_lost=9220 log_lost=34 bus_err=0 logs=131 ops=125 btn=40/40 ping=2000
-WINDOW us=20512054 busy_us=20277263 first_sample_us=19915 msp_used=800 msp_size=1024
+WINDOW us=20512050 busy_us=20277877 first_sample_us=19915 msp_used=792 msp_size=1024
 END
 ### BURST
 OK

@@ -39,56 +39,56 @@ END
 ### S3
 SCENARIO S3 seconds=20
 ..
-STAT name=sensor n=2050 min_us=1228 avg_us=1315 max_us=4563
-STAT name=sensor_jitter n=2049 min_us=0 avg_us=6 max_us=166
-STAT name=bus_wait n=2050 min_us=104 avg_us=145 max_us=3405
-STAT name=btn_latency n=40 min_us=152 avg_us=158 max_us=190
-STAT name=cmd_latency n=2000 min_us=1174 avg_us=2864 max_us=5327
-STAT name=op_c n=103 min_us=174109 avg_us=196309 max_us=199341
-STAT name=log_write n=143 min_us=2786 avg_us=3470 max_us=14047
+STAT name=sensor n=2050 min_us=1218 avg_us=1313 max_us=4427
+STAT name=sensor_jitter n=2050 min_us=0 avg_us=9 max_us=186
+STAT name=bus_wait n=2051 min_us=104 avg_us=141 max_us=3270
+STAT name=btn_latency n=40 min_us=152 avg_us=170 max_us=593
+STAT name=cmd_latency n=2000 min_us=1175 avg_us=3303 max_us=5033
+STAT name=op_c n=103 min_us=172984 avg_us=196222 max_us=199089
+STAT name=log_write n=143 min_us=2790 avg_us=3292 max_us=12037
 COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=143 ops=103 btn=40/40 ping=2000
-WINDOW us=20513774 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
-TASK name=cmd prio=3 run_us=1760166 pct=8.5 stack_free_words=39
-TASK name=IDLE prio=0 run_us=179090 pct=0.8 stack_free_words=43
-TASK name=op prio=1 run_us=17252870 pct=84.0 stack_free_words=45
-TASK name=sensor prio=4 run_us=1142716 pct=5.5 stack_free_words=143
-TASK name=event prio=5 run_us=9674 pct=0.0 stack_free_words=52
-TASK name=logger prio=2 run_us=173946 pct=0.8 stack_free_words=37
-HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=22
+WINDOW us=20514593 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1727027 pct=8.4 stack_free_words=42
+TASK name=op prio=1 run_us=17266257 pct=84.1 stack_free_words=45
+TASK name=IDLE prio=0 run_us=182608 pct=0.8 stack_free_words=43
+TASK name=sensor prio=4 run_us=1154803 pct=5.6 stack_free_words=143
+TASK name=event prio=5 run_us=9806 pct=0.0 stack_free_words=52
+TASK name=logger prio=2 run_us=176808 pct=0.8 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=25
 END
 ### COST
 COST switch_us min=116 max=176
 COST loop_us=164054 clean_us=160220 ticks=164 tick_cost_us=23
 END
 ### INVM
-STAT name=sensor n=198 min_us=1251 avg_us=1608 max_us=3805
-STAT name=sensor_jitter n=197 min_us=0 avg_us=9 max_us=65
-STAT name=bus_wait n=198 min_us=104 avg_us=433 max_us=2467
-STAT name=log_write n=120 min_us=2809 avg_us=10933 max_us=28436
+STAT name=sensor n=197 min_us=1251 avg_us=1646 max_us=3575
+STAT name=sensor_jitter n=197 min_us=0 avg_us=8 max_us=65
+STAT name=bus_wait n=198 min_us=104 avg_us=462 max_us=2049
+STAT name=log_write n=120 min_us=2811 avg_us=12201 max_us=28352
 COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=120 ops=0 btn=0/0 ping=0
-WINDOW us=1981430 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
-TASK name=cmd prio=3 run_us=1423045 pct=71.6 stack_free_words=39
-TASK name=op prio=1 run_us=4569 pct=0.2 stack_free_words=45
-TASK name=IDLE prio=0 run_us=313421 pct=15.7 stack_free_words=43
-TASK name=sensor prio=4 run_us=120841 pct=6.0 stack_free_words=143
+WINDOW us=1982534 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1413044 pct=71.1 stack_free_words=42
+TASK name=IDLE prio=0 run_us=311552 pct=15.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=122137 pct=6.1 stack_free_words=143
+TASK name=op prio=1 run_us=4687 pct=0.2 stack_free_words=45
 TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=52
-TASK name=logger prio=2 run_us=123978 pct=6.2 stack_free_words=37
+TASK name=logger prio=2 run_us=127939 pct=6.4 stack_free_words=37
 HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=37
 END
 ### INVS
-STAT name=sensor n=197 min_us=1244 avg_us=7709 max_us=29011
-STAT name=sensor_jitter n=196 min_us=0 avg_us=8103 max_us=19108
-STAT name=bus_wait n=197 min_us=102 avg_us=6521 max_us=27653
-STAT name=log_write n=62 min_us=2813 avg_us=30673 max_us=33526
-COUNT missed=53 rx_lost=0 log_lost=0 bus_err=0 logs=62 ops=0 btn=0/0 ping=0
-WINDOW us=1977681 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
-TASK name=cmd prio=3 run_us=1499278 pct=75.6 stack_free_words=39
-TASK name=op prio=1 run_us=5845 pct=0.2 stack_free_words=45
-TASK name=IDLE prio=0 run_us=244345 pct=12.3 stack_free_words=43
-TASK name=sensor prio=4 run_us=120593 pct=6.0 stack_free_words=143
+STAT name=sensor n=198 min_us=1244 avg_us=7472 max_us=28864
+STAT name=sensor_jitter n=197 min_us=0 avg_us=7822 max_us=18982
+STAT name=bus_wait n=198 min_us=102 avg_us=6284 max_us=27659
+STAT name=log_write n=63 min_us=2807 avg_us=29550 max_us=33573
+COUNT missed=52 rx_lost=0 log_lost=0 bus_err=0 logs=63 ops=0 btn=0/0 ping=0
+WINDOW us=1978288 busy_us=0 first_sample_us=44847 msp_used=656 msp_size=1024
+TASK name=cmd prio=3 run_us=1500067 pct=75.6 stack_free_words=42
+TASK name=op prio=1 run_us=5147 pct=0.2 stack_free_words=45
+TASK name=IDLE prio=0 run_us=251570 pct=12.6 stack_free_words=43
+TASK name=sensor prio=4 run_us=120615 pct=6.0 stack_free_words=143
 TASK name=event prio=5 run_us=0 pct=0.0 stack_free_words=52
-TASK name=logger prio=2 run_us=109761 pct=5.5 stack_free_words=37
-HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=51
+TASK name=logger prio=2 run_us=106792 pct=5.3 stack_free_words=37
+HEAP free=912 min_ever_free=912 total=5240 sim_lost_switch=41
 END
 ### STARVE
 STAT name=sensor n=250 min_us=1229 avg_us=1284 max_us=2020

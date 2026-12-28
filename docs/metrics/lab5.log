@@ -61,32 +61,32 @@ END
 ### S3
 SCENARIO S3 seconds=20
 ..
-STAT name=sensor n=2050 min_us=2052 avg_us=2150 max_us=3271
-STAT name=sensor_jitter n=2049 min_us=0 avg_us=24 max_us=1047
-STAT name=bus_wait n=2051 min_us=206 avg_us=237 max_us=1291
-STAT name=btn_latency n=40 min_us=253 avg_us=560 max_us=2006
-STAT name=cmd_latency n=2000 min_us=296 avg_us=1990 max_us=4325
-STAT name=op_c n=74 min_us=237957 avg_us=268840 max_us=281448
-STAT name=log_write n=114 min_us=4707 avg_us=6845 max_us=15145
-COUNT missed=0 rx_lost=0 log_lost=0 bus_err=9 logs=114 ops=74 btn=40/40 ping=2000
-WINDOW us=20519706 busy_us=0 first_sample_us=55600 msp_used=656 msp_size=1024
-TASK name=Console prio=3 run_us=1287883 pct=6.2 stack_free_words=30
-TASK name=IDLE prio=0 run_us=209069 pct=1.0 stack_free_words=43
-TASK name=Control prio=4 run_us=84070 pct=0.4 stack_free_words=33
-TASK name=Capture prio=1 run_us=13783013 pct=67.1 stack_free_words=30
-TASK name=Logger prio=2 run_us=267244 pct=1.3 stack_free_words=32
-TASK name=Bus prio=6 run_us=2610082 pct=12.7 stack_free_words=41
-TASK name=Sensor prio=5 run_us=2290182 pct=11.1 stack_free_words=31
+STAT name=sensor n=2051 min_us=2027 avg_us=2116 max_us=3713
+STAT name=sensor_jitter n=2050 min_us=0 avg_us=33 max_us=1048
+STAT name=bus_wait n=2051 min_us=206 avg_us=213 max_us=1254
+STAT name=btn_latency n=40 min_us=238 avg_us=636 max_us=3002
+STAT name=cmd_latency n=2000 min_us=405 avg_us=2651 max_us=4672
+STAT name=op_c n=75 min_us=237643 avg_us=266841 max_us=276022
+STAT name=log_write n=115 min_us=4725 avg_us=6752 max_us=16126
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=5 logs=115 ops=75 btn=40/40 ping=2000
+WINDOW us=20522450 busy_us=0 first_sample_us=55600 msp_used=656 msp_size=1024
+TASK name=Console prio=3 run_us=1229214 pct=5.9 stack_free_words=30
+TASK name=IDLE prio=0 run_us=102426 pct=0.4 stack_free_words=43
+TASK name=Control prio=4 run_us=83042 pct=0.4 stack_free_words=31
+TASK name=Capture prio=1 run_us=13977519 pct=68.0 stack_free_words=24
+TASK name=Logger prio=2 run_us=267852 pct=1.3 stack_free_words=36
+TASK name=Bus prio=6 run_us=2627036 pct=12.7 stack_free_words=41
+TASK name=Sensor prio=5 run_us=2245716 pct=10.9 stack_free_words=31
 QUEUE Bus max_used=2/8
 QUEUE Sensor max_used=1/4
 QUEUE Controller max_used=1/8
 QUEUE Console max_used=4/8
-QUEUE Logger max_used=1/8
+QUEUE Logger max_used=2/8
 QUEUE Capture max_used=1/4
-DEFER Logger min_free=9/9
+DEFER Logger min_free=8/9
 POOL 1 min_free=17/20
 POOL 2 min_free=5/8
-LOST lines=0 buttons=0 sim_switch=121
+LOST lines=0 buttons=0 sim_switch=133
 OPCTL timeouts=0 late=0 cancel_max_us=0
 END
 ### COST
@@ -117,19 +117,19 @@ LOST lines=0 buttons=0 sim_switch=121
 OPCTL timeouts=0 late=0 cancel_max_us=0
 END
 ### INV
-STAT name=sensor n=199 min_us=2001 avg_us=2155 max_us=3248
-STAT name=sensor_jitter n=197 min_us=0 avg_us=131 max_us=863
-STAT name=bus_wait n=198 min_us=206 avg_us=289 max_us=1335
-STAT name=log_write n=60 min_us=4844 avg_us=30123 max_us=66676
-COUNT missed=0 rx_lost=0 log_lost=0 bus_err=12 logs=60 ops=0 btn=0/0 ping=0
-WINDOW us=1992180 busy_us=0 first_sample_us=55600 msp_used=656 msp_size=1024
-TASK name=Console prio=3 run_us=1201411 pct=60.1 stack_free_words=28
-TASK name=Logger prio=2 run_us=158782 pct=7.9 stack_free_words=32
-TASK name=IDLE prio=0 run_us=37937 pct=1.8 stack_free_words=43
-TASK name=Capture prio=1 run_us=0 pct=0.0 stack_free_words=30
-TASK name=Control prio=4 run_us=0 pct=0.0 stack_free_words=33
-TASK name=Bus prio=6 run_us=375900 pct=18.8 stack_free_words=41
-TASK name=Sensor prio=5 run_us=215987 pct=10.8 stack_free_words=29
+STAT name=sensor n=198 min_us=2038 avg_us=2150 max_us=3243
+STAT name=sensor_jitter n=197 min_us=0 avg_us=162 max_us=923
+STAT name=bus_wait n=199 min_us=206 avg_us=278 max_us=1344
+STAT name=log_write n=60 min_us=4859 avg_us=31451 max_us=66672
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=11 logs=60 ops=0 btn=0/0 ping=0
+WINDOW us=1993827 busy_us=0 first_sample_us=55600 msp_used=656 msp_size=1024
+TASK name=Console prio=3 run_us=1210599 pct=60.5 stack_free_words=30
+TASK name=Logger prio=2 run_us=157087 pct=7.8 stack_free_words=32
+TASK name=IDLE prio=0 run_us=37939 pct=1.8 stack_free_words=43
+TASK name=Control prio=4 run_us=0 pct=0.0 stack_free_words=31
+TASK name=Capture prio=1 run_us=0 pct=0.0 stack_free_words=24
+TASK name=Bus prio=6 run_us=376441 pct=18.8 stack_free_words=41
+TASK name=Sensor prio=5 run_us=218028 pct=10.9 stack_free_words=21
 QUEUE Bus max_used=2/8
 QUEUE Sensor max_used=1/4
 QUEUE Controller max_used=0/8
@@ -139,7 +139,7 @@ QUEUE Capture max_used=0/4
 DEFER Logger min_free=8/9
 POOL 1 min_free=17/20
 POOL 2 min_free=5/8
-LOST lines=0 buttons=0 sim_switch=138
+LOST lines=0 buttons=0 sim_switch=158
 OPCTL timeouts=0 late=0 cancel_max_us=0
 END
 ### STARVE
@@ -416,10 +416,11 @@ LOST lines=0 buttons=0 sim_switch=811
 OPCTL timeouts=0 late=0 cancel_max_us=0
 END
 ### FAULT
-OK sensor off t_us=110218970
-EVT t_us=110243818 name=sensor_lost
-OK sensor on t_us=111289255
-EVT t_us=111347215 name=sensor_ok
+OK sensor off t_us=68258870
+EVT t_us=68284691 name=sensor_lost
+OK sensor on t_us=72354057
+EVT t_us=72468026 name=sensor_ok
+### BUSFAULT
 OK bus fault
 EVT t_us=112183672 name=bus_fault
 EVT t_us=112184563 name=sensor_lost
