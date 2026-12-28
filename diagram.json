@@ -1,0 +1,39 @@
+{
+  "version": 1, "author": "", "editor": "wokwi",
+  "parts": [
+    {"type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0, "left": 0, "attrs": {}},
+    {"type": "wokwi-mpu6050", "id": "imu", "top": -60, "left": 330, "attrs": {}},
+    {"type": "wokwi-ds1307", "id": "rtc", "top": 60, "left": 330, "attrs": {}},
+    {"type": "wokwi-potentiometer", "id": "pot", "top": 180, "left": 330, "attrs": {}},
+    {"type": "wokwi-pushbutton", "id": "btn", "top": 300, "left": 330, "attrs": {"color": "green"}},
+    {"type": "wokwi-logic-analyzer", "id": "la", "top": 300, "left": -190, "attrs": {"channelNames": "EVENT,REACT,SENSOR,OP,PRIO0,PRIO1,PRIO2,BUTTON"}}
+  ],
+  "connections": [
+    ["$serialMonitor:TX", "nucleo:PA3", "", []],
+    ["$serialMonitor:RX", "nucleo:PA2", "", []],
+    ["nucleo:D15", "imu:SCL", "gold", []],
+    ["nucleo:D14", "imu:SDA", "blue", []],
+    ["nucleo:3V3.1", "imu:VCC", "red", []],
+    ["nucleo:3V3.1", "imu:AD0", "red", []],
+    ["nucleo:GND.1", "imu:GND", "black", []],
+    ["nucleo:D15", "rtc:SCL", "gold", []],
+    ["nucleo:D14", "rtc:SDA", "blue", []],
+    ["nucleo:5V.1", "rtc:5V", "red", []],
+    ["nucleo:GND.1", "rtc:GND", "black", []],
+    ["nucleo:A0", "pot:SIG", "green", []],
+    ["nucleo:3V3.1", "pot:VCC", "red", []],
+    ["nucleo:GND.1", "pot:GND", "black", []],
+    ["nucleo:D2", "btn:1.l", "violet", []],
+    ["nucleo:GND.1", "btn:2.l", "black", []],
+    ["nucleo:D8", "la:D0", "gray", []],
+    ["nucleo:D12", "la:D1", "gray", []],
+    ["nucleo:D11", "la:D2", "gray", []],
+    ["nucleo:D10", "la:D3", "gray", []],
+    ["nucleo:D3", "la:D4", "gray", []],
+    ["nucleo:D5", "la:D5", "gray", []],
+    ["nucleo:D6", "la:D6", "gray", []],
+    ["nucleo:D2", "la:D7", "gray", []],
+    ["nucleo:GND.1", "la:GND", "black", []]
+  ],
+  "dependencies": {}
+}

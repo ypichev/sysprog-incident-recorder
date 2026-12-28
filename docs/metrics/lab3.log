@@ -1,0 +1,66 @@
+### BOOT
+BANNER fw=lab3 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=0 damaged=0 last_seq=0
+### S1
+SCENARIO S1 seconds=10
+STAT name=loop n=1052 min_us=157 avg_us=1021 max_us=1168
+STAT name=sensor n=1050 min_us=968 avg_us=994 max_us=1140
+STAT name=sensor_jitter n=1049 min_us=0 avg_us=4 max_us=21
+COUNT missed=0 rx_lost=0 log_lost=0 bus_err=0 logs=0 ops=0 btn=0/0 ping=0
+WINDOW us=10505618 busy_us=1074705 first_sample_us=19915 msp_used=800 msp_size=1024
+END
+### S2
+SCENARIO S2 seconds=20
+..
+STAT name=loop n=1963 min_us=156 avg_us=1601 max_us=161096
+STAT name=sensor n=1942 min_us=978 avg_us=1002 max_us=1191
+STAT name=sensor_jitter n=1941 min_us=0 avg_us=569 max_us=159073
+STAT name=btn_latency n=7 min_us=53 avg_us=91 max_us=244
+STAT name=cmd_latency n=20 min_us=168 avg_us=3604 max_us=67211
+STAT name=op_c n=7 min_us=155900 avg_us=156773 max_us=157487
+STAT name=log_write n=14 min_us=2425 avg_us=2429 max_us=2452
+COUNT missed=105 rx_lost=0 log_lost=0 bus_err=0 logs=14 ops=7 btn=7/7 ping=20
+WINDOW us=20511129 busy_us=3144648 first_sample_us=19915 msp_used=800 msp_size=1024
+END
+### S3
+SCENARIO S3 seconds=20
+..
+STAT name=loop n=172 min_us=90 avg_us=117891 max_us=162461
+STAT name=sensor n=152 min_us=979 avg_us=1015 max_us=1194
+STAT name=sensor_jitter n=151 min_us=6 avg_us=124727 max_us=152476
+STAT name=btn_latency n=40 min_us=1883 avg_us=87304 max_us=161268
+STAT name=cmd_latency n=114 min_us=148216 avg_us=3283832 max_us=4045165
+STAT name=op_c n=125 min_us=154993 avg_us=158107 max_us=158592
+STAT name=log_write n=131 min_us=2433 avg_us=2456 max_us=2556
+COUNT missed=1859 rx_lost=9220 log_lost=34 bus_err=0 logs=131 ops=125 btn=40/40 ping=2000
+WINDOW us=20512054 busy_us=20277263 first_sample_us=19915 msp_used=800 msp_size=1024
+END
+### BURST
+OK
+OK burst 50
+STAT name=loop n=189 min_us=29 avg_us=2645 max_us=158500
+STAT name=sensor n=174 min_us=970 avg_us=995 max_us=1149
+STAT name=sensor_jitter n=173 min_us=0 avg_us=1741 max_us=151982
+STAT name=btn_latency n=2 min_us=23 avg_us=79197 max_us=158371
+STAT name=op_c n=2 min_us=154988 avg_us=155398 max_us=155808
+STAT name=log_write n=4 min_us=2432 avg_us=2440 max_us=2449
+COUNT missed=29 rx_lost=0 log_lost=0 bus_err=0 logs=4 ops=2 btn=2/50 ping=0
+WINDOW us=2049270 busy_us=499924 first_sample_us=19915 msp_used=800 msp_size=1024
+END
+### FAULT
+OK sensor off t_us=59127287
+EVT t_us=59155015 name=sensor_lost
+OK sensor on t_us=60197307
+EVT t_us=60207022 name=sensor_ok
+OK bus fault
+EVT t_us=61094873 name=sensor_lost
+OK bus ok
+EVT t_us=61957005 name=sensor_ok
+### CRASH
+BANNER fw=lab3 build=2b7ec8d clk=48000000 calib_us=8005
+JOURNAL ok=1 valid=4 damaged=1 last_seq=153
+REC seq=150 code=5 arg=0 t_ms=59155 crc=ok
+REC seq=151 code=6 arg=0 t_ms=60207 crc=ok
+REC seq=147 code=4 arg=2 t_ms=57247 crc=ok
+REC seq=153 code=6 arg=0 t_ms=61957 crc=ok
+REC seq=149 code=4 arg=2 t_ms=62817 crc=bad

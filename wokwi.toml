@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'release/lab5.hex'
+elf = 'firmware/build/lab5/lab5.elf'

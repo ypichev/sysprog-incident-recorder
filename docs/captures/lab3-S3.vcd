@@ -1,0 +1,46 @@
+$comment Fragment of a Wokwi logic analyzer record, scenario S3, build 2b7ec8d, starts at 4488519 us $end
+$timescale 100ns $end
+$scope module logic $end
+$var wire 1 ! EVENT $end
+$var wire 1 " REACT $end
+$var wire 1 # SENSOR $end
+$var wire 1 $ OP $end
+$var wire 1 % PRIO0 $end
+$var wire 1 & PRIO1 $end
+$var wire 1 ' PRIO2 $end
+$var wire 1 ( BUTTON $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+0"
+0#
+1$
+0%
+0&
+0'
+1(
+#600000
+1!
+#600083
+0!
+#781088
+0$
+#781870
+1#
+#791438
+0#
+#791603
+1"
+#791833
+0"
+#818026
+1$
+#2387963
+0$
+#2388758
+1#
+#2398328
+0#
+#2424866
+1$
